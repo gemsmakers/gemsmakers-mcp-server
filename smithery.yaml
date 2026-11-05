@@ -1,0 +1,17 @@
+# Smithery.ai MCP Specification
+startCommand:
+  type: stdio
+  config:
+    command: node
+    args:
+      - index.js
+metadata:
+  name: gemsmakers-mcp-server
+  description: Official GemsMakers precision scientific, engineering, and bullion melt calculation MCP server.
+  iconUrl: https://gemsmakers.com/icons/icon-512.png
+  tags:
+    - engineering
+    - calculator
+    - bullion
+    - horology
+    - science

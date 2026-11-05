@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GemsMakers Model Context Protocol (MCP) Server — Open-Source Reference | GemsMakers</title>
+  <meta name="description" content="Official Model Context Protocol (MCP) server for Claude Desktop, Cursor, and Windsurf providing AI agents with real-time empirical scientific tools.">
+  <link rel="canonical" href="https://gemsmakers.com/developers.php">
+  <style>
+    :root {
+      --bg: #04070e;
+      --card: #090e1a;
+      --border: #1a2538;
+      --cyan: #00f5d4;
+      --gold: #ffc452;
+      --text: #f0f4f8;
+      --muted: #8b9bb4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      padding: 0;
+    }
+    header {
+      background: rgba(9, 14, 26, 0.95);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .brand { font-weight: 800; font-size: 1.15rem; color: #fff; text-decoration: none; }
+    .brand span { color: var(--cyan); }
+    .nav-links a { color: var(--muted); margin-left: 18px; text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--cyan); }
+    .container { max-width: 960px; margin: 0 auto; padding: 40px 20px 80px; }
+    .hero { text-align: center; margin-bottom: 40px; }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 245, 212, 0.12);
+      border: 1px solid rgba(0, 245, 212, 0.35);
+      color: var(--cyan);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #fff 40%, var(--cyan) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+    }
+    .lead { color: var(--muted); font-size: 1.1rem; max-width: 720px; margin: 0 auto 24px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 32px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    }
+    h2 { font-size: 1.35rem; color: #fff; margin-bottom: 16px; font-weight: 700; }
+    .code-box {
+      background: #020617;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-family: monospace;
+      color: var(--cyan);
+      font-size: 0.95rem;
+      overflow-x: auto;
+      margin-bottom: 16px;
+    }
+    ul.feat-list { list-style: none; margin-bottom: 16px; }
+    ul.feat-list li {
+      padding: 8px 0;
+      color: var(--muted);
+      border-bottom: 1px solid #141d2d;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    ul.feat-list li:before { content: "✓"; color: var(--cyan); font-weight: 800; }
+    .cta-btn {
+      background: linear-gradient(135deg, var(--cyan) 0%, #00bfa5 100%);
+      color: #04070e;
+      font-weight: 800;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.95rem;
+    }
+    .footer-mesh {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      margin-top: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-mesh a { color: var(--cyan); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="https://gemsmakers.com/" class="brand">💎 Gems<span>Makers</span> Open Source</a>
+    <nav class="nav-links">
+      <a href="https://gemsmakers.com/developers.php">Primary Studio</a>
+      <a href="https://gemsmakers.com/datasets.php">Datasets</a>
+      <a href="https://gemsmakers.com/compare.php">Comparisons</a>
+      <a href="https://gemsmakers.com/glossary.php">Glossary</a>
+      <a href="https://gemsmakers.com/calculate-query.php">Worked Queries</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge">Open Source JavaScript SDK • GitHub Pages</div>
+      <h1>GemsMakers Model Context Protocol (MCP) Server</h1>
+      <p class="lead">Official Model Context Protocol (MCP) server for Claude Desktop, Cursor, and Windsurf providing AI agents with real-time empirical scientific tools.</p>
+      <div>
+        <a href="https://gemsmakers.com/developers.php" class="cta-btn">🚀 Open Full Studio on GemsMakers &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Live Embedded Interactive Calculator (GemsMakers Web Component) -->
+    <section class="card">
+      <h2>⚡ Live Interactive Web Component SDK Demo</h2>
+      <p style="color:var(--muted); font-size:0.9rem; margin-bottom:18px;">This live calculator runs client-side powered directly by the GemsMakers Web Component SDK (<code>widget.js</code>).</p>
+      
+      <div class="gemsmakers-widget" data-type="gold-melt" data-theme="dark"></div>
+      <script async src="https://gemsmakers.com/widget.js"></script>
+    </section>
+
+    <!-- Installation & Usage -->
+    <section class="card">
+      <h2>📦 NPM Installation &amp; Node.js Usage</h2>
+      <div class="code-box">npm install @gemsmakers/mcp-server</div>
+      <div class="code-box">const { mcp.tool } = require('@gemsmakers/mcp-server');
+
+// Certified high-precision calculation
+console.log(mcp.tool('calculate_gold_melt') / mcp.tool('calculate_beam_deflection'));</div>
+    </section>
+
+    <!-- Key Mathematical Features -->
+    <section class="card">
+      <h2>📐 Scientific &amp; Mathematical Capabilities</h2>
+      <ul class="feat-list">
+        <li>Full JSON-RPC 2.0 and MCP specification compliance</li><li>5 core empirical scientific computation tools callable by LLMs in real time</li><li>Compatible with Claude Desktop, Cursor, Windsurf, and custom AI agents</li><li>Certified OpenAPI 3.1.0 and Smithery / Glama registry metadata included</li>
+      </ul>
+      <div style="margin-top:20px;">
+        <a href="https://gemsmakers.com/glossary.php" style="color:var(--gold); font-size:0.9rem; text-decoration:none; font-weight:700;">
+          📖 View peer-reviewed equations in the Scientific Formula Glossary &rarr;
+        </a>
+      </div>
+    </section>
+
+    <!-- Backlink Mesh Footer -->
+    <div class="footer-mesh">
+      <span>Part of the <a href="https://gemsmakers.com/">GemsMakers.com</a> Computational Network</span>
+      <div style="display:flex; gap:16px;">
+        <a href="https://gemsmakers.com/datasets.php">📊 Open Datasets</a>
+        <a href="https://gemsmakers.com/compare.php">⚖️ Comparisons</a>
+        <a href="https://gemsmakers.com/cheatsheets.php">📑 Cheat-Sheets</a>
+        <a href="https://gemsmakers.com/developers.php">⚡ API Hub</a>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

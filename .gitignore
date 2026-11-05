@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+*.tgz
+*.tar.gz
+*.zip
+*.exe
+.env
+.DS_Store

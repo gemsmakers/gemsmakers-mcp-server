@@ -59,7 +59,7 @@ $gcSchema = [
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#101f37">
-<link rel="stylesheet" href="classroom.css?v=2">
+<link rel="stylesheet" href="classroom.css?v=3">
 <script type="application/ld+json"><?= json_encode($gcSchema, JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
 <script src="classroom.js?v=2" defer></script>
 </head>
@@ -75,11 +75,11 @@ $gcSchema = [
   <a class="navlink" href="#teachers">Teacher notes</a>
 </nav>
 <main>
-  <header class="hero">
+  <section class="hero" aria-labelledby="rotation-question">
     <div class="wrap scene">
       <div class="intro">
         <p class="label"><span class="sun" aria-hidden="true">✦</span> Music + Space <span aria-hidden="true">/</span> 10 min</p>
-        <h1>Which star<br>spins <em>faster?</em></h1>
+        <h1 id="rotation-question">Which star<br>spins <em>faster?</em></h1>
         <p>Each mark shows one turn of a spinning star. Both rows span one second. Look at the pattern and make a prediction.</p>
         <div class="answers" role="group" aria-label="Which star spins faster?" hidden>
           <button type="button" value="vela" aria-pressed="false">Vela</button>
@@ -115,7 +115,7 @@ $gcSchema = [
         <a class="paper" href="<?= gcEsc($gcWorksheet) ?>">Worksheet &amp; key <span>PDF ↗</span></a>
       </div>
     </div>
-  </header>
+  </section>
   <?php gcAd(); ?>
   <section id="activities" class="wrap library" aria-labelledby="library-title">
     <p class="label">Activity library</p>

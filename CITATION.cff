@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software in teaching or research, please cite this release."
+type: software
+title: "GemsMakers MCP Server"
+authors:
+  - name: "GemsMakers"
+version: "2.0.0"
+date-released: "2026-12-30"
+repository-code: "https://github.com/gemsmakers/gemsmakers-mcp-server"
+url: "https://gemsmakers.com/developers.php#mcp"
+license: MIT
+abstract: >-
+  A read-only Model Context Protocol server for discovering music, games,
+  space, fashion, science and archaeology experiences. Includes paired
+  classroom activities, a local stdio transport and a hosted HTTP transport.
+keywords:
+  - Model Context Protocol
+  - education
+  - interactive simulations
+  - classroom activities

@@ -1,7 +1,7 @@
 <!-- mcp-name: io.github.gemsmakers/mcp-server -->
 # GemsMakers MCP Server
 
-[![MCP checks](https://github.com/gemsmakers/gemsmakers-mcp-server/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/gemsmakers/gemsmakers-mcp-server/actions/workflows/ci.yml) · [Release downloads](https://github.com/gemsmakers/gemsmakers-mcp-server/releases) · [Classroom](https://gemsmakers.com/classroom/) · [API documentation](https://gemsmakers.com/developers.php#mcp)
+[![MCP checks](https://github.com/gemsmakers/gemsmakers-mcp-server/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/gemsmakers/gemsmakers-mcp-server/actions/workflows/ci.yml) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.gemsmakers%2Fmcp-server/versions/latest) · [Release downloads](https://github.com/gemsmakers/gemsmakers-mcp-server/releases) · [Classroom](https://gemsmakers.com/classroom/) · [API documentation](https://gemsmakers.com/developers.php#mcp)
 
 Find a playable instrument, a browser game or an interactive lab on [GemsMakers](https://gemsmakers.com/). Ask a follow-up about the controls, or combine two interests in one short activity. The server returns direct links for your browser and can run six calculations through the [GemsMakers API](https://gemsmakers.com/developers.php).
 
@@ -20,6 +20,46 @@ The endpoint accepts MCP POST requests. For browser instructions, use the [setup
 Use `find_activities` with `{"category":"music","with_category":"space"}`. [Compare two pulsars in your browser](https://gemsmakers.com/classroom/#music-space) or [print the student sheet and teacher key](https://gemsmakers.com/classroom/GemsMakers-Pulsar-Lab.pdf). The audio model turns spin rates into rhythms. You can also solve the activity by counting marks.
 
 [![How many times does Vela turn in the time it takes Crab to rotate 30 times?](https://gemsmakers.com/classroom/pulsars.png)](https://gemsmakers.com/classroom/)
+
+### Client setup
+
+For [Codex](https://developers.openai.com/codex/mcp/), run the following in your terminal.
+
+```sh
+codex mcp add gemsmakers --url https://gemsmakers.com/mcp
+codex mcp get gemsmakers
+```
+
+For [Claude Code](https://code.claude.com/docs/en/mcp), run this in the project where you want to use it.
+
+```sh
+claude mcp add --transport http gemsmakers https://gemsmakers.com/mcp
+```
+
+For a [VS Code workspace](https://code.visualstudio.com/docs/agents/reference/mcp-configuration), merge the entry into the `servers` object in `.vscode/mcp.json`.
+
+```json
+{
+  "servers": {
+    "gemsmakers": {
+      "type": "http",
+      "url": "https://gemsmakers.com/mcp"
+    }
+  }
+}
+```
+
+### Make a request without an AI account
+
+From a source checkout of the main branch, install the locked dependencies. The [example client](https://github.com/gemsmakers/gemsmakers-mcp-server/blob/main/examples/lesson.js) prints a lesson link, two steps, a question and a worksheet when available.
+
+```sh
+npm ci --ignore-scripts
+npm run lesson -- music space
+npm run lesson -- --local fashion archaeology
+```
+
+The first request uses the public service. The second starts a local stdio process and works offline after setup. The example is available in the current source tree. For the published release, use the install options below.
 
 ## Try the six collections
 
@@ -114,4 +154,4 @@ The offline tests cover MCP schemas, validation, resources, an actual stdio subp
 
 Run `npm run generate` after changing tool schemas or lesson data. See [contributing](https://github.com/gemsmakers/gemsmakers-mcp-server/blob/main/CONTRIBUTING.md) for the classroom preview and optional public endpoint checks.
 
-[MIT license](LICENSE) · [Changelog](CHANGELOG.md) · [Developer API](https://gemsmakers.com/developers.php)
+[Cite this software](https://github.com/gemsmakers/gemsmakers-mcp-server/blob/main/CITATION.cff) · [MIT license](LICENSE) · [Changelog](CHANGELOG.md) · [Developer API](https://gemsmakers.com/developers.php)

@@ -5,12 +5,13 @@
   "main": "index.js",
   "type": "module",
   "bin": {
-    "gemsmakers-mcp-server": "./index.js"
+    "gemsmakers-mcp-server": "index.js"
   },
   "scripts": {
     "start": "node index.js",
+    "lesson": "node examples/lesson.js",
     "check": "node scripts/check.js",
-    "test": "node --test test/unit.test.js test/server.test.js test/http.test.js",
+    "test": "node --test test/unit.test.js test/server.test.js test/http.test.js test/example.test.js",
     "test:live": "node --test test/live.test.js",
     "serve": "node serve.js",
     "generate": "node scripts/public-data.js --write",
@@ -42,7 +43,9 @@
     "README.md",
     "CHANGELOG.md",
     "LICENSE",
-    "serve.js"
+    "serve.js",
+    "examples/lesson.js",
+    "CITATION.cff"
   ],
   "repository": {
     "type": "git",

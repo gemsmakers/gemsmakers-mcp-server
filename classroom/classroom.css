@@ -1,5 +1,5 @@
 body { margin: 0; background: #f8f8f3; color: #172a40; }
-#gc { font: 17px/1.52 "Avenir Next", "Segoe UI", Arial, sans-serif; color: #172a40; }
+#gc { background: #f8f8f3; color-scheme: light; font: 17px/1.52 "Avenir Next", "Segoe UI", Arial, sans-serif; color: #172a40; }
 #gc *, #gc *::before, #gc *::after { box-sizing: border-box; }
 #gc [hidden] { display: none !important; }
 #gc a { color: #00685e; text-decoration-thickness: 1px; text-underline-offset: .18em; }

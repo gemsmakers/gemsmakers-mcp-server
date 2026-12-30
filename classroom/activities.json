@@ -1,0 +1,298 @@
+{
+  "topics": {
+    "music": "https://gemsmakers.com/music.php",
+    "games": "https://gemsmakers.com/gaming.php",
+    "space": "https://gemsmakers.com/space.php",
+    "fashion": "https://gemsmakers.com/fashion.php",
+    "science": "https://gemsmakers.com/science.php",
+    "archaeology": "https://gemsmakers.com/archaeology.php"
+  },
+  "activities": [
+    {
+      "title": "Can you hear a spinning star?",
+      "steps": [
+        {
+          "title": "Pulsar & Star Sounds Observatory",
+          "url": "https://gemsmakers.com/pulsarstarsounds.php",
+          "category": "music",
+          "try_it": "Listen to Vela and the Crab pulsar. Which has the faster pulse?"
+        },
+        {
+          "title": "Crab Nebula Pulsar Engine",
+          "url": "https://gemsmakers.com/pulsar-wind-nebula-crab-synchrotron-lab.php",
+          "category": "space",
+          "try_it": "Trace the energy from the spinning star to the glowing nebula."
+        }
+      ],
+      "question": "In this sound model, what does a faster rhythm tell you about a star’s spin?",
+      "lesson_url": "https://gemsmakers.com/classroom/#music-space",
+      "worksheet_url": "https://gemsmakers.com/classroom/GemsMakers-Pulsar-Lab.pdf"
+    },
+    {
+      "title": "Two ways to change pitch",
+      "steps": [
+        {
+          "title": "Jiahu Crane Bone Flute",
+          "url": "https://gemsmakers.com/jiahu-9000yr-crane-bone-flute-lab.php",
+          "category": "archaeology",
+          "try_it": "Play two fingerings on the reconstructed flute and compare their pitch."
+        },
+        {
+          "title": "Virtual Oud",
+          "url": "https://gemsmakers.com/virtual-oud.php",
+          "category": "music",
+          "try_it": "Pluck two of the eleven strings, record a short phrase and loop it."
+        }
+      ],
+      "question": "What changes the pitch on a flute, and what can you change on a string?",
+      "lesson_url": "https://gemsmakers.com/classroom/#archaeology-music"
+    },
+    {
+      "title": "From dye vats to design",
+      "steps": [
+        {
+          "title": "Ancient Indigo & Madder Dye Lab",
+          "url": "https://gemsmakers.com/ancient-indigo-madder-lake-dye-lab.php",
+          "category": "archaeology",
+          "try_it": "Compare how indigo and madder give cloth different colours."
+        },
+        {
+          "title": "3D Handbag Size & Fit Studio",
+          "url": "https://gemsmakers.com/handbag-size-fit-3d/",
+          "category": "fashion",
+          "try_it": "Compare two bags at the same scale and check which holds your essentials."
+        }
+      ],
+      "question": "Which dye colour would you choose for a bag to contrast with your outfit?",
+      "lesson_url": "https://gemsmakers.com/classroom/#archaeology-fashion"
+    },
+    {
+      "title": "The colour of an outfit",
+      "steps": [
+        {
+          "title": "The Science of Colours",
+          "url": "https://gemsmakers.com/the-science-of-colours/",
+          "category": "science",
+          "try_it": "Pick one colour and look for a way to create it by mixing light."
+        },
+        {
+          "title": "3D Handbag Size & Fit Studio",
+          "url": "https://gemsmakers.com/handbag-size-fit-3d/",
+          "category": "fashion",
+          "try_it": "Compare two bags at the same scale and check which holds your essentials."
+        }
+      ],
+      "question": "How does mixing light differ from choosing colours for dyed fabric?",
+      "lesson_url": "https://gemsmakers.com/classroom/#science-fashion"
+    },
+    {
+      "title": "Find the rhythm of a rally",
+      "steps": [
+        {
+          "title": "Rhythm Studio",
+          "url": "https://gemsmakers.com/rhythmtrainer.php",
+          "category": "music",
+          "try_it": "Tap a steady beat, then try it again at a slower pace."
+        },
+        {
+          "title": "Prismace Tennis 3D",
+          "url": "https://gemsmakers.com/prismacetennis.php",
+          "category": "games",
+          "try_it": "Try to keep one rally going for five shots."
+        }
+      ],
+      "question": "Tap once at every racket hit. How does the rhythm change when you send a high lob?",
+      "lesson_url": "https://gemsmakers.com/classroom/#music-games"
+    },
+    {
+      "title": "Set the runway tempo",
+      "steps": [
+        {
+          "title": "Rhythm Studio",
+          "url": "https://gemsmakers.com/rhythmtrainer.php",
+          "category": "music",
+          "try_it": "Tap a steady beat, then try it again at a slower pace."
+        },
+        {
+          "title": "3D Runway Walk Trainer",
+          "url": "https://gemsmakers.com/runway-walk-trainer/",
+          "category": "fashion",
+          "try_it": "Watch the foot placement for one stride, then follow the shoulder movement."
+        }
+      ],
+      "question": "Try a steady beat at 100 BPM. What changes when the model walks at that tempo?",
+      "lesson_url": "https://gemsmakers.com/classroom/#music-fashion"
+    },
+    {
+      "title": "Mix light and sound",
+      "steps": [
+        {
+          "title": "The Science of Colours",
+          "url": "https://gemsmakers.com/the-science-of-colours/",
+          "category": "science",
+          "try_it": "Pick one colour and look for a way to create it by mixing light."
+        },
+        {
+          "title": "Blood Moon Piano",
+          "url": "https://gemsmakers.com/blood-moon-piano.php",
+          "category": "music",
+          "try_it": "Play three notes together. Change just one and listen for the difference."
+        }
+      ],
+      "question": "When you combine two light colours or two notes, can you still identify the parts?",
+      "lesson_url": "https://gemsmakers.com/classroom/#science-music"
+    },
+    {
+      "title": "Where is the ring?",
+      "steps": [
+        {
+          "title": "Ring Rush 3D",
+          "url": "https://gemsmakers.com/ringrush.php",
+          "category": "games",
+          "try_it": "Follow the first ring through the tunnel and watch how the gates move."
+        },
+        {
+          "title": "How Black Holes Work",
+          "url": "https://gemsmakers.com/how-black-holes-work/",
+          "category": "space",
+          "try_it": "Orbit the black hole and track a star as it passes behind the dark center."
+        }
+      ],
+      "question": "How can you tell a gate you could fly through from a ring made of bent light?",
+      "lesson_url": "https://gemsmakers.com/classroom/#games-space"
+    },
+    {
+      "title": "Design for a tennis rally",
+      "steps": [
+        {
+          "title": "Prismace Tennis 3D",
+          "url": "https://gemsmakers.com/prismacetennis.php",
+          "category": "games",
+          "try_it": "Try to keep one rally going for five shots."
+        },
+        {
+          "title": "Shoe Fit Studio",
+          "url": "https://gemsmakers.com/shoe-fit-studio/",
+          "category": "fashion",
+          "try_it": "Check the shoe size estimate against your foot length."
+        }
+      ],
+      "question": "Watch the quick changes of direction. Which parts of a shoe would you change for this player?",
+      "lesson_url": "https://gemsmakers.com/classroom/#games-fashion"
+    },
+    {
+      "title": "Find a route at sea",
+      "steps": [
+        {
+          "title": "Ocean Journey 3D",
+          "url": "https://gemsmakers.com/oceanjourney.php",
+          "category": "games",
+          "try_it": "Guide the dolphin through the first world and protect the golden fish."
+        },
+        {
+          "title": "Viking Sun Compass & Sunstone Lab",
+          "url": "https://gemsmakers.com/viking-uunartoq-calcite-sunstone-compass-lab.php",
+          "category": "archaeology",
+          "try_it": "Compare the disc fragment with the sunstone experiment. What can each tell us?"
+        }
+      ],
+      "question": "What cues help you navigate in the game, and what could a navigator use on the open sea?",
+      "lesson_url": "https://gemsmakers.com/classroom/#games-archaeology"
+    },
+    {
+      "title": "Two kinds of lens",
+      "steps": [
+        {
+          "title": "Glasses Size & 3D Frame Finder",
+          "url": "https://gemsmakers.com/eyeglass-size-fit-3d/",
+          "category": "fashion",
+          "try_it": "Compare two frame widths while keeping the bridge size the same."
+        },
+        {
+          "title": "How Black Holes Work",
+          "url": "https://gemsmakers.com/how-black-holes-work/",
+          "category": "space",
+          "try_it": "Orbit the black hole and track a star as it passes behind the dark center."
+        }
+      ],
+      "question": "How does a glass lens change the path of light? What bends light near a black hole?",
+      "lesson_url": "https://gemsmakers.com/classroom/#fashion-space"
+    },
+    {
+      "title": "From a dye vat to a rainbow",
+      "steps": [
+        {
+          "title": "Ancient Indigo & Madder Dye Lab",
+          "url": "https://gemsmakers.com/ancient-indigo-madder-lake-dye-lab.php",
+          "category": "archaeology",
+          "try_it": "Compare how indigo and madder give cloth different colours."
+        },
+        {
+          "title": "The Science of Colours",
+          "url": "https://gemsmakers.com/the-science-of-colours/",
+          "category": "science",
+          "try_it": "Pick one colour and look for a way to create it by mixing light."
+        }
+      ],
+      "question": "What happens to the colours in white light when it hits blue cloth instead of a prism?",
+      "lesson_url": "https://gemsmakers.com/classroom/#archaeology-science"
+    },
+    {
+      "title": "Motion from the sidelines",
+      "steps": [
+        {
+          "title": "Timberline Run 3D",
+          "url": "https://gemsmakers.com/timberlinerun.php",
+          "category": "games",
+          "try_it": "Pick a marble before the race. Where on the track does the lead change?"
+        },
+        {
+          "title": "Train Ball Physics Lab",
+          "url": "https://gemsmakers.com/why-doesnt-the-ball-fly-backward/",
+          "category": "science",
+          "try_it": "Predict where a tossed ball will land from inside the moving train."
+        }
+      ],
+      "question": "How would a marble race look from a camera moving alongside the leading marble?",
+      "lesson_url": "https://gemsmakers.com/classroom/#games-science"
+    },
+    {
+      "title": "Two ways to orbit",
+      "steps": [
+        {
+          "title": "Solar System Explorer",
+          "url": "https://gemsmakers.com/solar-system-explorer/",
+          "category": "science",
+          "try_it": "Follow sunlight toward Neptune and compare the spacing of the planets."
+        },
+        {
+          "title": "Earth & Moon",
+          "url": "https://gemsmakers.com/earth-and-moon-how-it-works/",
+          "category": "space",
+          "try_it": "Compare the positions of Earth, the Moon and the Sun during a new and a full moon."
+        }
+      ],
+      "question": "What stays at the center in each view, and what changes when you zoom out?",
+      "lesson_url": "https://gemsmakers.com/classroom/#science-space"
+    },
+    {
+      "title": "Timekeepers in the sky",
+      "steps": [
+        {
+          "title": "Egyptian Merkhet Star Clock",
+          "url": "https://gemsmakers.com/egyptian-merkhet-star-transit-clock-lab.php",
+          "category": "archaeology",
+          "try_it": "Follow a star as it crosses the reference line of the ancient clock."
+        },
+        {
+          "title": "Earth & Moon",
+          "url": "https://gemsmakers.com/earth-and-moon-how-it-works/",
+          "category": "space",
+          "try_it": "Compare the positions of Earth, the Moon and the Sun during a new and a full moon."
+        }
+      ],
+      "question": "Which change would be more useful for tracking hours, and which for tracking a month?",
+      "lesson_url": "https://gemsmakers.com/classroom/#archaeology-space"
+    }
+  ]
+}

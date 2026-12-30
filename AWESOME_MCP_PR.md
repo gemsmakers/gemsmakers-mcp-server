@@ -1,5 +1,7 @@
-# Suggested directory entry
+# Directory entry
 
-- [GemsMakers MCP Server](https://github.com/gemsmakers/gemsmakers-mcp-server) helps users find playable instruments, browser games, space simulations, fashion studios, science experiments and archaeology labs. Pair any two topics for a guided activity or run one of six calculations.
+[**GemsMakers**](https://github.com/gemsmakers/gemsmakers-mcp-server) helps MCP clients find playable instruments, games, space simulations, fashion studios, science experiments and archaeology labs. It also pairs subjects into [15 classroom activities](https://gemsmakers.com/classroom/) and provides six calculators.
 
-Use the v2 description after publication. The package name is `gemsmakers-mcp-server` and the MCP registry identifier is `io.github.gemsmakers/mcp-server`.
+- Connect with Streamable HTTP at `https://gemsmakers.com/mcp` or run the [local stdio server](https://github.com/gemsmakers/gemsmakers-mcp-server/releases).
+- [Setup and examples](https://gemsmakers.com/developers.php#mcp)
+- MIT license

@@ -115,6 +115,7 @@ test("six categories and cross-category requests have useful first hits", async 
     ["a handbag to fit my things", "handbag-size-fit-3d/"],
     ["can i hear a pulsar", "pulsarstarsounds.php"],
     ["how do ships float", "how-do-ships-float/"],
+    ["can I hear a spinning star", "pulsarstarsounds.php"],
     ["Viking navigation lab", "viking-uunartoq-calcite-sunstone-compass-lab.php"],
   ]) assert.equal(search(data, { query }).results[0]?.url, link(path), query);
 });
@@ -122,6 +123,10 @@ test("six categories and cross-category requests have useful first hits", async 
 test("each curated pairing connects two distinct hubs with direct links and a question", () => {
   const { results } = findActivities();
   assert.deepEqual(new Set(results.flatMap(a => a.steps.map(s => s.category))), new Set(categories));
+  assert.equal(new Set(results.map(r => r.lesson_url)).size, 15);
+  const worksheets = results.filter(r => r.worksheet_url);
+  assert.equal(worksheets.length, 1);
+  assert.equal(worksheets[0].lesson_url, link("classroom/#music-space"));
   for (const { steps, question } of results) {
     assert.notEqual(steps[0].category, steps[1].category);
     assert.ok(steps.every(s => s.try_it && s.url.startsWith("https://gemsmakers.com/")));

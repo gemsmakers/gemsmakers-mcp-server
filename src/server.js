@@ -9,9 +9,8 @@ import { link, name, version, readSite } from "./http.js";
 const category = z.enum([...categories, "archeology"])
   .transform(value => value === "archeology" ? "archaeology" : value).optional();
 
-export function createServer({ read = readSite } = {}) {
+export function createServer({ read = readSite, catalog = createCatalog({ read }) } = {}) {
   const server = new McpServer({ name, version });
-  const catalog = createCatalog({ read });
 
   function register(tool, { description, inputSchema }, handler) {
     server.registerTool(tool, {
@@ -47,7 +46,7 @@ export function createServer({ read = readSite } = {}) {
   }, ({ url }) => details(catalog, read, url));
 
   register("find_activities", {
-    description: "Get short, curated two-stop activities linking different topics, each with a hands-on task and a discussion question. Works offline. Opening the linked pages requires a browser.",
+    description: "Get short, curated two-stop activities linking different topics, each with a hands-on task, a discussion question and a shareable lesson_url. Music plus space includes a printable worksheet_url. Works offline. Opening the linked pages requires a browser.",
     inputSchema: z.strictObject({
       category,
       with_category: category.describe("Optional second topic for the same activity"),

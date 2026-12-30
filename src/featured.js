@@ -18,7 +18,7 @@ const picks = [
     "Compare the four open strings, then try to identify one by ear."],
   ["music", "blood-moon-piano.php", "Blood Moon Piano", "keyboard instrument dark 88 keys record",
     "Play three notes together. Change just one and listen for the difference."],
-  ["music", "pulsarstarsounds.php", "Pulsar & Star Sounds Observatory", "space neutron stars sonification listen rhythm",
+  ["music", "pulsarstarsounds.php", "Pulsar & Star Sounds Observatory", "space neutron stars spinning sonification listen rhythm Vela Crab",
     "Listen to Vela and the Crab pulsar. Which has the faster pulse?"],
   ["music", "rhythmtrainer.php", "Rhythm Studio", "beat timing metronome percussion practice",
     "Tap a steady beat, then try it again at a slower pace."],
@@ -83,7 +83,7 @@ export const featured = new Map(picks.map(([category, path, title, keywords, try
 // The order matters. Each question asks visitors to connect the two observations.
 export const activities = [
   ["Can you hear a spinning star?", "pulsarstarsounds.php", "pulsar-wind-nebula-crab-synchrotron-lab.php",
-    "What does the rhythm represent when radio pulses are turned into audio?"],
+    "In this sound model, what does a faster rhythm tell you about a star’s spin?"],
   ["Two ways to change pitch", "jiahu-9000yr-crane-bone-flute-lab.php", "virtual-oud.php",
     "What changes the pitch on a flute, and what can you change on a string?"],
   ["From dye vats to design", "ancient-indigo-madder-lake-dye-lab.php", "handbag-size-fit-3d/",

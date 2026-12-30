@@ -28,6 +28,7 @@ for (const [query, expected] of [
   ["black holes", "how-black-holes-work/"],
   ["handbag size", "handbag-size-fit-3d/"],
   ["how do ships float", "how-do-ships-float/"],
+  ["can I hear a spinning star", "pulsarstarsounds.php"],
   ["Viking navigation lab", "viking-uunartoq-calcite-sunstone-compass-lab.php"],
   ["play an ancient instrument", "jiahu-9000yr-crane-bone-flute-lab.php"],
   ["space game", "ringrush.php"],

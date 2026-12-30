@@ -1,9 +1,25 @@
 <!-- mcp-name: io.github.gemsmakers/mcp-server -->
 # GemsMakers MCP Server
 
+[![MCP checks](https://github.com/gemsmakers/gemsmakers-mcp-server/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/gemsmakers/gemsmakers-mcp-server/actions/workflows/ci.yml) · [Release downloads](https://github.com/gemsmakers/gemsmakers-mcp-server/releases) · [Classroom](https://gemsmakers.com/classroom/) · [API documentation](https://gemsmakers.com/developers.php#mcp)
+
 Find a playable instrument, a browser game or an interactive lab on [GemsMakers](https://gemsmakers.com/). Ask a follow-up about the controls, or combine two interests in one short activity. The server returns direct links for your browser and can run six calculations through the [GemsMakers API](https://gemsmakers.com/developers.php).
 
-**Try this first.** Ask your assistant, “Can I hear a spinning star?” Open the [Pulsar Observatory](https://gemsmakers.com/pulsarstarsounds.php) and compare the rhythms of Vela and the Crab pulsar. Then visit the [Crab Nebula lab](https://gemsmakers.com/pulsar-wind-nebula-crab-synchrotron-lab.php) to explore what powers the glow. What do you hear when radio pulses are mapped to sound?
+## Connect in a minute
+
+Create a remote **Streamable HTTP** connection in your MCP client. No API key is required.
+
+```text
+https://gemsmakers.com/mcp
+```
+
+The endpoint accepts MCP POST requests. For browser instructions, use the [setup guide](https://gemsmakers.com/developers.php#mcp). For clients supporting an HTTP entry in `mcpServers`, the URL goes in the `url` field. Other clients may ask you to choose a transport in their settings.
+
+> Give me a ten-minute activity that combines music and space. Include a worksheet.
+
+Use `find_activities` with `{"category":"music","with_category":"space"}`. [Compare two pulsars in your browser](https://gemsmakers.com/classroom/#music-space) or [print the student sheet and teacher key](https://gemsmakers.com/classroom/GemsMakers-Pulsar-Lab.pdf). The audio model turns spin rates into rhythms. You can also solve the activity by counting marks.
+
+[![How many times does Vela turn in the time it takes Crab to rotate 30 times?](https://gemsmakers.com/classroom/pulsars.png)](https://gemsmakers.com/classroom/)
 
 ## Try the six collections
 
@@ -16,12 +32,18 @@ Find a playable instrument, a browser game or an interactive lab on [GemsMakers]
 | [Science](https://gemsmakers.com/science.php) | Let me change the cargo to see why a ship floats. | [Ship buoyancy lab](https://gemsmakers.com/how-do-ships-float/) |
 | [Archaeology](https://gemsmakers.com/archaeology.php) | Find an ancient instrument I can try. | [Jiahu flute lab](https://gemsmakers.com/jiahu-9000yr-crane-bone-flute-lab.php) |
 
-## Run the review branch
+## Install a local stdio server
 
-Use Node.js 20 or newer and npm. No API key is required. This branch contains the v2 preview. Installing the public npm package may give you an earlier version.
+Use Node.js 20 or newer. To run the exact release from GitHub, configure your client to use the following command and arguments.
 
 ```sh
-git clone --branch v2.0 https://github.com/gemsmakers/gemsmakers-mcp-server.git
+npx --yes --package=https://github.com/gemsmakers/gemsmakers-mcp-server/releases/download/v2.0.0/gemsmakers-mcp-server-2.0.0.tgz gemsmakers-mcp-server
+```
+
+For a local checkout with locked dependency versions, use the tagged source.
+
+```sh
+git clone --branch v2.0.0 https://github.com/gemsmakers/gemsmakers-mcp-server.git
 cd gemsmakers-mcp-server
 npm ci --ignore-scripts
 node -p "require('node:path').resolve('index.js')"
@@ -53,7 +75,7 @@ If your client asks for a command and arguments separately, use `node` and the s
 - Use `music`, `games`, `space`, `fashion`, `science` or `archaeology` as a category. The spelling `archeology` also works. For discovery across collections, omit the category. A space-themed audio studio can live in music.
 - Pass short topic words in `query`. Matching uses whole words, selected aliases and topic tags. Results with the best word coverage come first. Omit the query to browse. Supply `next_offset` as the next `offset` until it is null. The default page size is 6, with a maximum of 20.
 - Game results omit the FPS settings optimizer and sensitivity converter by default. Set `include_utilities` to `true` to include them. The [arcade feed](https://gemsmakers.com/arcade-feed.json.php) supplies controls for selected titles.
-- Choose any two different categories for one of 15 curated activities. Choose one to see its five pairings. Omit both for the full list.
+- Choose any two different categories for one of 15 curated activities. Choose one to see its five pairings. Omit both for the full list. Each activity has a shareable `lesson_url`. Music plus space also includes a `worksheet_url`.
 - Read the MCP resource `gemsmakers://collections` for all six directory links and 29 featured starting points. The resource and paired activities work offline. Opening a page requires internet access.
 
 ## Calculate
@@ -73,7 +95,11 @@ The dating tool accepts a UK Registered Design number, a backstamp, a lozenge cl
 
 The server reads the structured item lists published on the six hubs. It keeps each list in memory for 15 minutes and shares simultaneous refreshes. Inspect `sources` to distinguish a successful catalog read (`live`), a previous successful result during an outage (`stale`), and a bundled selection (`featured`). The latter two retry after 30 seconds on the next request. The date checked is independent of publication date.
 
-Search words stay in the local process. A details lookup fetches only a page from the catalog. A calculation sends its parameters to GemsMakers over HTTPS. Keep personal data out of the inputs. Requests have a time limit, a response size limit and no redirects. Treat page excerpts as external data. This package does not execute page scripts or launch a browser.
+With stdio, search words stay in the local process. With hosted HTTP, your client sends the tool arguments to GemsMakers. The server shares public listings across clients, keeps no conversation session and does not log request bodies. The site may record ordinary HTTP access logs. A details lookup fetches only a page from the catalog. A calculation sends its parameters to GemsMakers over HTTPS. Keep personal data out of the inputs. Requests have a time limit, a response size limit and no redirects. Treat page excerpts as external data. This package does not execute page scripts or launch a browser.
+
+## Run HTTP on your own computer
+
+Run `npm run serve` after installing dependencies. The server listens at `http://127.0.0.1:3829/mcp`. Set `PORT` to change the loopback port. Each POST is independent. The service expects one JSON message up to 16 KiB and supports 12 concurrent requests and up to 90 POSTs per address per minute. It validates Host and Origin and does not offer a separate GET stream. Leave `MCP_TRUST_PROXY` unset for local use. The hosted deployment sets it to `1` behind a single trusted reverse proxy that appends the connecting address to `X-Forwarded-For`.
 
 ## Development
 
@@ -84,6 +110,8 @@ npm run test:live
 npm pack --dry-run
 ```
 
-The offline tests include MCP schema, validation, resource and stdio subprocess checks. The separate live suite contacts GemsMakers to verify search rankings, metadata and calculation responses. GitHub Actions runs the offline checks on Node 20, 22 and 24.
+The offline tests cover MCP schemas, validation, resources, an actual stdio subprocess and HTTP clients on loopback. The separate live suite contacts GemsMakers to verify search rankings, metadata and calculation responses. GitHub Actions runs the offline checks on Node 20, 22 and 24.
+
+Run `npm run generate` after changing tool schemas or lesson data. See [contributing](https://github.com/gemsmakers/gemsmakers-mcp-server/blob/main/CONTRIBUTING.md) for the classroom preview and optional public endpoint checks.
 
 [MIT license](LICENSE) · [Changelog](CHANGELOG.md) · [Developer API](https://gemsmakers.com/developers.php)

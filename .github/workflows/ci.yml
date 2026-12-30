@@ -19,5 +19,11 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm run check
+      - name: Check the public classroom example
+        if: matrix.node == 24
+        run: |
+          php -l classroom/index.php
+          php classroom/index.php > "$RUNNER_TEMP/classroom.html"
+          test "$(grep -c '<details' "$RUNNER_TEMP/classroom.html")" = 15
       - run: npm test
       - run: npm pack --dry-run

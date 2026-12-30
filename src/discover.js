@@ -9,7 +9,7 @@ const synonyms = new Map([
   ["holes", "hole"], ["sounds", "sound"], ["labs", "lab"], ["puzzles", "puzzle"],
   ["shoes", "shoe"], ["bags", "bag"], ["handbags", "handbag"], ["sizes", "size"],
   ["ships", "ship"], ["recording", "record"], ["races", "racing"], ["race", "racing"],
-  ["pulsars", "pulsar"], ["dolphins", "dolphin"], ["flutes", "flute"], ["orbits", "orbit"], ["hear", "listen"],
+  ["pulsars", "pulsar"], ["dolphins", "dolphin"], ["flutes", "flute"], ["orbits", "orbit"], ["hear", "listen"], ["floats", "float"], ["spinning", "spin"],
 ]);
 const filler = new Set(("a about an and are at be browser can could do does explore find for free from " +
   "give how i in interactive is it learn let like me my of on online or play please show some " +
@@ -102,7 +102,11 @@ export function findActivities({ category, with_category } = {}) {
       return { title: pick.title, url: link(path), category: pick.category, try_it: pick.try_it };
     });
     if ([category, with_category].every(c => !c || steps.some(s => s.category === c))) {
-      results.push({ title, steps, question });
+      const lesson_url = link("classroom/#" + steps.map(s => s.category).join("-"));
+      const extra = paths[0] === "pulsarstarsounds.php"
+        ? { worksheet_url: link("classroom/GemsMakers-Pulsar-Lab.pdf") }
+        : {};
+      results.push({ title, steps, question, lesson_url, ...extra });
     }
   }
   return { source: "curated", results };

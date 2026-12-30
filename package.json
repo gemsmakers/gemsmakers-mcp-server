@@ -10,8 +10,11 @@
   "scripts": {
     "start": "node index.js",
     "check": "node scripts/check.js",
-    "test": "node --test test/unit.test.js test/server.test.js",
-    "test:live": "node --test test/live.test.js"
+    "test": "node --test test/unit.test.js test/server.test.js test/http.test.js",
+    "test:live": "node --test test/live.test.js",
+    "serve": "node serve.js",
+    "generate": "node scripts/public-data.js --write",
+    "test:hosted": "node --test test/hosted.test.js"
   },
   "keywords": [
     "mcp",
@@ -38,7 +41,8 @@
     "server.json",
     "README.md",
     "CHANGELOG.md",
-    "LICENSE"
+    "LICENSE",
+    "serve.js"
   ],
   "repository": {
     "type": "git",

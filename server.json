@@ -3,20 +3,16 @@
   "name": "io.github.gemsmakers/mcp-server",
   "version": "2.0.0",
   "title": "GemsMakers Interactive Explorer",
-  "description": "Explore GemsMakers music, games, space, fashion, science and archaeology with paired activities and calculators.",
-  "websiteUrl": "https://gemsmakers.com",
+  "description": "Explore music, games, space, fashion, science and archaeology with hands-on activities.",
+  "websiteUrl": "https://gemsmakers.com/developers.php#mcp",
   "repository": {
     "url": "https://github.com/gemsmakers/gemsmakers-mcp-server",
     "source": "github"
   },
-  "packages": [
+  "remotes": [
     {
-      "registryType": "npm",
-      "identifier": "gemsmakers-mcp-server",
-      "version": "2.0.0",
-      "transport": {
-        "type": "stdio"
-      }
+      "type": "streamable-http",
+      "url": "https://gemsmakers.com/mcp"
     }
   ]
 }

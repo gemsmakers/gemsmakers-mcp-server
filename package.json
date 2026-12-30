@@ -1,36 +1,55 @@
 {
   "name": "gemsmakers-mcp-server",
-  "version": "1.0.0",
-  "description": "Model Context Protocol (MCP) server for GemsMakers precision scientific and engineering calculators.",
+  "version": "2.0.0",
+  "description": "Explore GemsMakers music, games, space, fashion, science and archaeology through MCP. Find live experiences, try paired activities and run calculations.",
   "main": "index.js",
   "type": "module",
   "bin": {
     "gemsmakers-mcp-server": "./index.js"
   },
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "check": "node scripts/check.js",
+    "test": "node --test test/unit.test.js test/server.test.js test/http.test.js",
+    "test:live": "node --test test/live.test.js",
+    "serve": "node serve.js",
+    "generate": "node scripts/public-data.js --write",
+    "test:hosted": "node --test test/hosted.test.js"
   },
   "keywords": [
     "mcp",
     "model-context-protocol",
-    "claude",
-    "cursor",
-    "windsurf",
-    "calculator",
-    "gold-melt",
-    "horology",
-    "engineering"
+    "gemsmakers",
+    "music",
+    "games",
+    "space",
+    "fashion",
+    "science",
+    "archaeology",
+    "calculators"
   ],
   "author": "GemsMakers (https://gemsmakers.com)",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.1"
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
   },
   "mcpName": "io.github.gemsmakers/mcp-server",
   "files": [
     "index.js",
+    "src/",
     "server.json",
     "README.md",
-    "LICENSE"
-  ]
+    "CHANGELOG.md",
+    "LICENSE",
+    "serve.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gemsmakers/gemsmakers-mcp-server.git"
+  },
+  "homepage": "https://gemsmakers.com/developers.php",
+  "engines": {
+    "node": ">=20"
+  }
 }

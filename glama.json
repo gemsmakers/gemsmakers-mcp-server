@@ -1,7 +1,7 @@
 {
   "$schema": "https://glama.ai/mcp/schema/v1",
   "name": "gemsmakers-mcp-server",
-  "description": "Scientific, engineering, and bullion calculation tools powered by GemsMakers.com.",
+  "description": "Explore GemsMakers music, games, space, fashion, science and archaeology with paired activities and calculators.",
   "homepage": "https://gemsmakers.com/developers.php",
   "repository": "https://github.com/gemsmakers/gemsmakers-mcp-server",
   "transport": "stdio",

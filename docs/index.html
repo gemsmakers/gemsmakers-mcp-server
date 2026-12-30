@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GemsMakers Model Context Protocol (MCP) Server — Open-Source Reference | GemsMakers</title>
-  <meta name="description" content="Official Model Context Protocol (MCP) server for Claude Desktop, Cursor, and Windsurf providing AI agents with real-time empirical scientific tools.">
+  <meta name="description" content="Find music, games, space simulations, fashion studios, science experiments and archaeology labs with your MCP client.">
   <link rel="canonical" href="https://gemsmakers.com/developers.php">
   <style>
     :root {
@@ -80,6 +80,8 @@
       color: var(--cyan);
       font-size: 0.95rem;
       overflow-x: auto;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
       margin-bottom: 16px;
     }
     ul.feat-list { list-style: none; margin-bottom: 16px; }
@@ -117,6 +119,14 @@
       gap: 12px;
     }
     .footer-mesh a { color: var(--cyan); text-decoration: none; }
+    @media (max-width: 700px) {
+      header { position: static; display: block; }
+      .nav-links { display: flex; gap: 12px; flex-wrap: wrap; }
+      .nav-links a { margin: 0; }
+      .card { padding: 18px; }
+      h1 { font-size: 1.8rem; }
+      .footer-mesh > div { flex-wrap: wrap; }
+    }
   </style>
 </head>
 <body>
@@ -134,44 +144,48 @@
 
   <main class="container">
     <section class="hero">
-      <div class="badge">Open Source JavaScript SDK • GitHub Pages</div>
+      <div class="badge">Open source • v2 preview</div>
       <h1>GemsMakers Model Context Protocol (MCP) Server</h1>
-      <p class="lead">Official Model Context Protocol (MCP) server for Claude Desktop, Cursor, and Windsurf providing AI agents with real-time empirical scientific tools.</p>
+      <p class="lead">Find music, games, space simulations, fashion studios, science experiments and archaeology labs with your MCP client.</p>
       <div>
         <a href="https://gemsmakers.com/developers.php" class="cta-btn">🚀 Open Full Studio on GemsMakers &rarr;</a>
       </div>
     </section>
 
-    <!-- Live Embedded Interactive Calculator (GemsMakers Web Component) -->
     <section class="card">
-      <h2>⚡ Live Interactive Web Component SDK Demo</h2>
-      <p style="color:var(--muted); font-size:0.9rem; margin-bottom:18px;">This live calculator runs client-side powered directly by the GemsMakers Web Component SDK (<code>widget.js</code>).</p>
-      
+      <h2>Try two activities together</h2>
+      <p class="lead">Ask your assistant to combine music and archaeology. Play the reconstructed Jiahu flute, then try the oud. How do you change the pitch on each instrument?</p>
+      <a class="cta-btn" href="https://gemsmakers.com/jiahu-9000yr-crane-bone-flute-lab.php">Try the Jiahu flute</a>
+      <a class="cta-btn" href="https://gemsmakers.com/virtual-oud.php">Play the oud</a>
+    </section>
+
+    <section class="card">
+      <h2>Run the v2 preview with Node.js 20 or newer</h2>
+      <pre class="code-box">git clone --branch v2.0 https://github.com/gemsmakers/gemsmakers-mcp-server.git
+cd gemsmakers-mcp-server
+npm ci --ignore-scripts
+node -p "require('node:path').resolve('index.js')"</pre>
+      <p>Use <code>node</code> as the stdio command in your MCP client. Pass the absolute path printed above as its only argument.</p>
+    </section>
+
+    <section class="card">
+      <h2>What to ask</h2>
+      <ul class="feat-list">
+        <li>Can I record a loop with a virtual oud on my phone?</li>
+        <li>Find a dolphin game and explain the controls.</li>
+        <li>Show me how a black hole bends light.</li>
+        <li>Where can I check if a laptop will fit in a handbag?</li>
+        <li>Find a ship I can load with cargo to explore buoyancy.</li>
+        <li>How do I try a Viking navigation experiment?</li>
+      </ul>
+      <a href="https://gemsmakers.com/glossary.php" style="color:var(--gold)">View the scientific formula glossary</a>
+    </section>
+
+    <section class="card">
+      <h2>Existing calculator demo</h2>
+      <p class="lead">The five original calculations remain available. Try the gold melt widget here.</p>
       <div class="gemsmakers-widget" data-type="gold-melt" data-theme="dark"></div>
       <script async src="https://gemsmakers.com/widget.js"></script>
-    </section>
-
-    <!-- Installation & Usage -->
-    <section class="card">
-      <h2>📦 NPM Installation &amp; Node.js Usage</h2>
-      <div class="code-box">npm install @gemsmakers/mcp-server</div>
-      <div class="code-box">const { mcp.tool } = require('@gemsmakers/mcp-server');
-
-// Certified high-precision calculation
-console.log(mcp.tool('calculate_gold_melt') / mcp.tool('calculate_beam_deflection'));</div>
-    </section>
-
-    <!-- Key Mathematical Features -->
-    <section class="card">
-      <h2>📐 Scientific &amp; Mathematical Capabilities</h2>
-      <ul class="feat-list">
-        <li>Full JSON-RPC 2.0 and MCP specification compliance</li><li>5 core empirical scientific computation tools callable by LLMs in real time</li><li>Compatible with Claude Desktop, Cursor, Windsurf, and custom AI agents</li><li>Certified OpenAPI 3.1.0 and Smithery / Glama registry metadata included</li>
-      </ul>
-      <div style="margin-top:20px;">
-        <a href="https://gemsmakers.com/glossary.php" style="color:var(--gold); font-size:0.9rem; text-decoration:none; font-weight:700;">
-          📖 View peer-reviewed equations in the Scientific Formula Glossary &rarr;
-        </a>
-      </div>
     </section>
 
     <!-- Backlink Mesh Footer -->

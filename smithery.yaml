@@ -7,11 +7,12 @@ startCommand:
       - index.js
 metadata:
   name: gemsmakers-mcp-server
-  description: Official GemsMakers precision scientific, engineering, and bullion melt calculation MCP server.
+  description: Explore GemsMakers music, games, space, fashion, science and archaeology with paired activities and calculators.
   iconUrl: https://gemsmakers.com/icons/icon-512.png
   tags:
-    - engineering
-    - calculator
-    - bullion
-    - horology
+    - music
+    - games
+    - space
+    - fashion
     - science
+    - archaeology

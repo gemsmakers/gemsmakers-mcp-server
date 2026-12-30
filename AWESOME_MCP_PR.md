@@ -1,13 +1,5 @@
-# Pull Request: Add GemsMakers Precision Scientific & Engineering MCP Server
+# Suggested directory entry
 
-## Server Details
-- **Name:** GemsMakers Precision Simulators
-- **MCP Identifier:** `io.github.gemsmakers/mcp-server`
-- **Repository:** https://github.com/gemsmakers/gemsmakers-mcp-server
-- **Category:** Science & Engineering / Calculators
-- **Description:** Model Context Protocol (MCP) server providing Claude and AI agents access to 2,700+ empirical scientific, horological, civil engineering, and bullion calculation engines.
+- [GemsMakers MCP Server](https://github.com/gemsmakers/gemsmakers-mcp-server) helps users find playable instruments, browser games, space simulations, fashion studios, science experiments and archaeology labs. Pair any two topics for a guided activity or run one of six calculations.
 
-## Markdown entry for README.md (punkpeye/awesome-mcp-servers & modelcontextprotocol/servers):
-```markdown
-- [GemsMakers MCP Server](https://github.com/gemsmakers/gemsmakers-mcp-server) - Precision scientific, civil engineering (AISC beam deflection), horology (watch caliber BPH & lift angle), and precious metals Archimedean alloy authentication MCP server powered by [GemsMakers.com](https://gemsmakers.com).
-```
+Use the v2 description after publication. The package name is `gemsmakers-mcp-server` and the MCP registry identifier is `io.github.gemsmakers/mcp-server`.

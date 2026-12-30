@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gemsmakers/mcp-server",
-  "version": "1.0.0",
-  "title": "GemsMakers Precision Scientific & Engineering Simulators",
-  "description": "MCP server for GemsMakers precision scientific, horology, and engineering calculators.",
+  "version": "2.0.0",
+  "title": "GemsMakers Interactive Explorer",
+  "description": "Explore GemsMakers music, games, space, fashion, science and archaeology with paired activities and calculators.",
   "websiteUrl": "https://gemsmakers.com",
   "repository": {
     "url": "https://github.com/gemsmakers/gemsmakers-mcp-server",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "gemsmakers-mcp-server",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "transport": {
         "type": "stdio"
       }

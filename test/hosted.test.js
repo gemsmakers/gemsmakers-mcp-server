@@ -14,6 +14,10 @@ test("the public service matches the release and answers through the SDK", { tim
     const info = client.getServerVersion();
     assert.equal(info.name, name);
     assert.equal(info.version, version);
+    assert.equal(info.title, manifest.title);
+    assert.equal(info.websiteUrl, manifest.homepage);
+    assert.deepEqual(info.icons, manifest.icons);
+    await client.ping();
     assert.deepEqual((await client.listTools()).tools, manifest.tools);
     assert.deepEqual((await client.listResources()).resources, manifest.resources);
     const activity = await client.callTool({ name: "find_activities", arguments: { category: "space", with_category: "music" } });

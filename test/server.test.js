@@ -36,6 +36,25 @@ test("MCP tool list advertises 9 read-only tools, strict schemas and line load u
   assert.match(beam.inputSchema.properties.load_n.description, /N\/m/);
 });
 
+test("MCP clients receive the server identity and help for every argument", async t => {
+  const client = await setup(t);
+  const info = client.getServerVersion();
+  assert.equal(info.title, "GemsMakers Interactive Explorer");
+  assert.equal(info.websiteUrl, "https://gemsmakers.com/developers.php#mcp");
+  assert.ok(info.icons?.length);
+  for (const icon of info.icons) {
+    assert.equal(new URL(icon.src).origin, "https://gemsmakers.com");
+    assert.equal(icon.mimeType, "image/png");
+    assert.ok(icon.sizes?.length);
+  }
+  for (const tool of (await client.listTools()).tools) {
+    assert.ok(tool.description?.trim(), tool.name);
+    for (const [key, field] of Object.entries(tool.inputSchema.properties)) {
+      assert.ok(field.description?.trim(), tool.name + "." + key + " needs a description");
+    }
+  }
+});
+
 test("legacy inputs and dating reach only their own fixed action, with structured and text output", async t => {
   const client = await setup(t, async path => {
     const [route, query] = path.split("?");
@@ -60,6 +79,9 @@ test("bad inputs never reach the network", async t => {
     ["search_tools", { limit: 0 }], ["search_tools", { category: "jewelry" }],
     ["find_activities", { category: "games", with_category: "games" }],
     ["get_tool_details", { url: "https://example.com/" }],
+    ["bullion_melt", { weight_g: 10, purity_pct: 0, spot_per_oz: 2500 }],
+    ["bullion_melt", { weight_g: 10, spot_per_oz: 0 }],
+    ["specific_gravity", { weight_air: 10, weight_water: 0 }],
     ["watch_beat_math", { bph: 1234, action: "search_tools" }],
     ["fossil_age_overlap", { taxa: "one," }], ["specific_gravity", { weight_air: 3, weight_water: 3 }],
     ["archaeological_dating", {}], ["archaeological_dating", { letter: "a" }],

@@ -4,8 +4,8 @@ type: software
 title: "GemsMakers MCP Server"
 authors:
   - name: "GemsMakers"
-version: "2.0.0"
-date-released: "2026-12-30"
+version: "2.0.1"
+date-released: "2026-12-31"
 repository-code: "https://github.com/gemsmakers/gemsmakers-mcp-server"
 url: "https://gemsmakers.com/developers.php#mcp"
 license: MIT

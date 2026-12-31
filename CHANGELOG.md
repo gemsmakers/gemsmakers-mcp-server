@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.1
+
+- Added descriptions to every input across all nine tools, including units, pagination and examples.
+- Published GemsMakers icons in two sizes and the same server identity over HTTP and stdio.
+- Reject zero purity and nonpositive spot prices and submerged weights before calling the API.
+- Added checks for missing input descriptions, icon sizes and hosted MCP ping responses.
+- Included the runnable lesson example and citation file in the npm package.
+
 ## 2.0.0
 
 - Added a stateless Streamable HTTP endpoint alongside stdio, with request size and rate limits.

@@ -40,8 +40,10 @@
 </ul>
 <p>On a hosted connection your client sends the tool inputs to GemsMakers. Keep personal information out of requests.</p>
 <h2>Run locally with stdio</h2>
-<p>Use a checkout of the tagged version and Node.js 20 or newer.</p>
-<pre><code>git clone --branch v2.0.0 https://github.com/gemsmakers/gemsmakers-mcp-server.git
+<p>With Node.js 20 or newer, start the server from <a href="https://www.npmjs.com/package/gemsmakers-mcp-server">npm</a>.</p>
+<pre><code>npx -y gemsmakers-mcp-server@2.0.1</code></pre>
+<p>For a local checkout with locked dependencies, use the tagged source.</p>
+<pre><code>git clone --branch v2.0.1 https://github.com/gemsmakers/gemsmakers-mcp-server.git
 cd gemsmakers-mcp-server
 npm ci --ignore-scripts
 node -p "require('node:path').resolve('index.js')"</code></pre>

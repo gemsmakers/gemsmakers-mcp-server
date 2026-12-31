@@ -1,9 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gemsmakers/mcp-server",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "title": "GemsMakers Interactive Explorer",
   "description": "Explore music, games, space, fashion, science and archaeology with hands-on activities.",
+  "icons": [
+    { "src": "https://gemsmakers.com/favicon.png", "mimeType": "image/png", "sizes": ["192x192"] },
+    { "src": "https://gemsmakers.com/logo.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
   "websiteUrl": "https://gemsmakers.com/developers.php#mcp",
   "repository": {
     "url": "https://github.com/gemsmakers/gemsmakers-mcp-server",

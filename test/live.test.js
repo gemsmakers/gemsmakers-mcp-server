@@ -1,10 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { createCatalog, details } from "../src/catalog.js";
 import { calculate } from "../src/calculations.js";
 import { search } from "../src/discover.js";
 import { featured } from "../src/featured.js";
-import { readSite, link } from "../src/http.js";
+import { readSite, link, origin } from "../src/http.js";
 
 const catalog = createCatalog();
 
@@ -58,3 +59,16 @@ for (const [action, args, metric, value] of [
     assert.equal(results[metric], value);
   });
 }
+
+test("registry icons are live PNGs of the advertised size", async () => {
+  const { icons } = JSON.parse(readFileSync(new URL("../server.json", import.meta.url)));
+  for (const icon of icons) {
+    assert.equal(new URL(icon.src).origin, origin);
+    const response = await fetch(icon.src, { redirect: "error", signal: AbortSignal.timeout(10000) });
+    assert.equal(response.status, 200, icon.src);
+    assert.equal(response.headers.get("content-type")?.split(";")[0], "image/png");
+    const image = Buffer.from(await response.arrayBuffer());
+    assert.equal(image.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
+    assert.deepEqual(icon.sizes, [image.readUInt32BE(16) + "x" + image.readUInt32BE(20)]);
+  }
+});

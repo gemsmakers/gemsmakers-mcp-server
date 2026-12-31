@@ -26,7 +26,7 @@ try {
   const { resources } = await client.listResources();
   sync("docs/well-known-mcp.json", {
     name, version, title: registry.title, description: registry.description,
-    homepage: registry.websiteUrl, repository: registry.repository.url,
+    icons: registry.icons, homepage: registry.websiteUrl, repository: registry.repository.url,
     transport: registry.remotes[0], remotes: registry.remotes,
     openapi: link("openapi.json"), llms_txt: link("llms.txt"),
     llms_full_txt: link("llms-full.txt"), oembed: link("oembed.php"),

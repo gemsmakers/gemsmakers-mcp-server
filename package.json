@@ -1,6 +1,6 @@
 {
   "name": "gemsmakers-mcp-server",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Explore GemsMakers music, games, space, fashion, science and archaeology through MCP. Find live experiences, try paired activities and run calculations.",
   "main": "index.js",
   "type": "module",

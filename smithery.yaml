@@ -8,7 +8,7 @@ startCommand:
 metadata:
   name: gemsmakers-mcp-server
   description: Explore GemsMakers music, games, space, fashion, science and archaeology with paired activities and calculators.
-  iconUrl: https://gemsmakers.com/icons/icon-512.png
+  iconUrl: https://gemsmakers.com/logo.png
   tags:
     - music
     - games

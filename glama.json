@@ -5,5 +5,5 @@
   "homepage": "https://gemsmakers.com/developers.php",
   "repository": "https://github.com/gemsmakers/gemsmakers-mcp-server",
   "transport": "stdio",
-  "icon": "https://gemsmakers.com/icons/icon-512.png"
+  "icon": "https://gemsmakers.com/logo.png"
 }

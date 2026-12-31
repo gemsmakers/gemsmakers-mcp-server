@@ -74,16 +74,22 @@ The first request uses the public service. The second starts a local stdio proce
 
 ## Install a local stdio server
 
-Use Node.js 20 or newer. To run the exact release from GitHub, configure your client to use the following command and arguments.
+Use Node.js 20 or newer. For [npm](https://www.npmjs.com/package/gemsmakers-mcp-server), set the command to `npx` and pass `-y` and `gemsmakers-mcp-server@2.0.1` as separate arguments.
 
 ```sh
-npx --yes --package=https://github.com/gemsmakers/gemsmakers-mcp-server/releases/download/v2.0.0/gemsmakers-mcp-server-2.0.0.tgz gemsmakers-mcp-server
+npx -y gemsmakers-mcp-server@2.0.1
+```
+
+You can also run the release archive directly from GitHub.
+
+```sh
+npx --yes --package=https://github.com/gemsmakers/gemsmakers-mcp-server/releases/download/v2.0.1/gemsmakers-mcp-server-2.0.1.tgz gemsmakers-mcp-server
 ```
 
 For a local checkout with locked dependency versions, use the tagged source.
 
 ```sh
-git clone --branch v2.0.0 https://github.com/gemsmakers/gemsmakers-mcp-server.git
+git clone --branch v2.0.1 https://github.com/gemsmakers/gemsmakers-mcp-server.git
 cd gemsmakers-mcp-server
 npm ci --ignore-scripts
 node -p "require('node:path').resolve('index.js')"
@@ -128,6 +134,8 @@ If your client asks for a command and arguments separately, use `node` and the s
 | `watch_beat_math` | `{"bph":28800}` |
 | `beam_deflection` | `{"load_n":1000,"length_m":2,"elasticity_gpa":200,"inertia_cm4":100}` |
 | `fossil_age_overlap` | `{"taxa":"Scaphites,Belemnitella"}` |
+
+For `bullion_melt`, give a positive spot price per troy ounce in USD. Set `karat` or `purity_pct` (for example, `92.5` for sterling silver). Karat takes priority if both are provided. Omitting both assumes pure metal. The tool rejects zero purity to prevent a misleading pure-metal result.
 
 The dating tool accepts a UK Registered Design number, a backstamp, a lozenge class or an assay office with a date letter. The resulting earliest date is an estimate. It cannot establish authenticity or an exact production date. For `beam_deflection`, the existing API field `load_n` means uniform load in **N/m**. Divide a total uniform load in newtons by the span in meters before calling. Engineering examples are for education.
 
